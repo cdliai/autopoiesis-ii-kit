@@ -1,0 +1,9 @@
+torch>=2.2
+transformers>=4.49
+safetensors>=0.4
+numpy
+scipy
+fastapi
+uvicorn
+websockets
+httpx

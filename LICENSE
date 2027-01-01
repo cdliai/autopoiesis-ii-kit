@@ -1,0 +1,364 @@
+CDLI-451 RECIPROCAL RESEARCH & NON-COMMERCIAL LICENCE v1.0
+=========================================================
+
+Copyright (c) 2026 CDLI Yapay Zeka Teknolojileri / CDLI Research Lab.
+All rights reserved.
+
+Effective Version: v1.0 (2026)
+TDM Reservation:   TDM-Reservation: 1 (Directive (EU) 2019/790, Article 4(3))
+Canonical URI:     https://cdli.ai/research/autopoiesis-ii/licence.html
+Licensor Contact:  info@cdli.ai
+
+NOTICE: READ CAREFULLY BEFORE ACCESSING, DOWNLOADING, VIEWING, COPYING,
+EXECUTING, OR OTHERWISE USING ANY PART OF THE LICENSED MATERIALS. THIS
+LICENCE IMPOSES EXPRESS CONDITIONS PRECEDENT ON THE GRANT OF RIGHTS. ANY
+USE BY AN EXCLUDED ENTITY OR OUTSIDE THE PERMITTED SCOPE IS UNLICENSED
+AND CONSTITUTES DIRECT COPYRIGHT INFRINGEMENT.
+
+
+------------------------------------------------------------------------
+SECTION 1. DEFINITIONS AND EXCLUSIVE OWNERSHIP
+------------------------------------------------------------------------
+
+1.1 "Licensor" means CDLI Yapay Zeka Teknolojileri Limited Şirketi
+    (operating as CDLI Yapay Zeka Teknolojileri and CDLI Research Lab),
+    with primary public presence at https://cdli.ai and official legal
+    and licensing contact at info@cdli.ai.
+
+1.2 "Licensed Materials" means the software source code, scripts
+    (including scripts/abliterate_multidir.py), configuration templates,
+    runtime modules, the AUTOPO02 binary state engine and format
+    specification, the four modular neuromodulatory organ weight files
+    totalling approximately 37.06 MiB (38,858,064 bytes) in safetensors
+    format (v21_endocrine_core.safetensors,
+    v21_neuromod_bridge.safetensors, v21_prefrontal_exec.safetensors,
+    and v211_sensory_ear_tr.safetensors), verification harnesses,
+    documentation, technical diagrams, figures, and accompanying release
+    artifacts made available by Licensor under this Licence.
+
+1.3 Express Exclusions from Licensed Materials. The Licensed Materials
+    explicitly EXCLUDE:
+    (a) upstream foundation and embedding model weights published under
+        the Apache License, Version 2.0 by Alibaba Cloud / Qwen Team
+        (including Qwen/Qwen3-4B-Instruct-2507, Qwen/Qwen3-4B-Base, and
+        Qwen/Qwen3-Embedding-0.6B), which remain governed exclusively by
+        their upstream licences as attributed in the accompanying NOTICE
+        file; and
+    (b) all private CDLI training, stance-grounding, evaluation, and
+        sensory-calibration corpora, internal curation pipelines, raw
+        private logs, and unreleased model checkpoints, which are
+        confidential proprietary assets and trade secrets of Licensor
+        and are NOT licensed or distributed hereunder.
+
+1.4 "Excluded Entity" has the meaning assigned in Section 3.
+
+1.5 "Licensee" means an individual or legal entity that (a) is NOT an
+    Excluded Entity and (b) strictly satisfies every condition precedent
+    set forth in Sections 2 through 5 of this Licence.
+
+1.6 "Outputs" means any activations, logs, benchmark records, telemetry,
+    evaluation results, synthetic text, derived parameter vectors, or
+    other artifacts produced through access to, execution of, or
+    processing of the Licensed Materials.
+
+1.7 Exclusive Ownership. As between Licensor and any recipient, all
+    right, title, and interest—including without limitation all
+    copyright, neighbouring rights, sui generis database rights,
+    registered and unregistered industrial property rights, know-how, and
+    trade secrets—in and to the Licensed Materials remain exclusively
+    with Licensor. No ownership interest, assignment, or implied licence
+    is transferred under this Licence. All rights not expressly granted
+    herein are reserved by Licensor.
+
+
+------------------------------------------------------------------------
+SECTION 2. CONDITIONAL NON-COMMERCIAL RESEARCH GRANT (CONDITION PRECEDENT)
+------------------------------------------------------------------------
+
+2.1 Limited Grant. Subject to strict and continuous compliance with all
+    conditions precedent stated in this Licence, Licensor grants to a
+    qualifying Licensee a limited, revocable, worldwide, non-exclusive,
+    non-transferable, non-sublicensable, royalty-free copyright licence
+    to download, store, inspect, execute, benchmark, reproduce verbatim
+    for internal archival review, and evaluate the Licensed Materials
+    solely for non-commercial academic or independent scientific
+    research, reproducibility verification, and scholarly peer review.
+
+2.2 Express Condition Precedent. The licence grant in Section 2.1 is
+    EXPRESSLY STRUCTURED AS A CONDITION PRECEDENT to the creation and
+    continuation of any copyright licence—not merely as an independent
+    contractual covenant. Qualification as a Licensee is strictly
+    conditioned upon:
+    (a) the recipient NOT being an Excluded Entity under Section 3; and
+    (b) the recipient's strict adherence to every restriction set forth
+        in Sections 3, 4, and 5.
+
+2.3 Consequence of Failed Condition Precedent. If any condition
+    precedent is not satisfied at the time of access, or ceases to be
+    satisfied thereafter, NO copyright licence or authorization is
+    granted or remains in effect. Any access, downloading, viewing,
+    copying, caching, execution, hosting, analysis, or other use of the
+    Licensed Materials by an Excluded Entity or in breach of a condition
+    precedent lacks any legal licence and constitutes direct COPYRIGHT
+    INFRINGEMENT—including under Law No. 5846 on Intellectual and
+    Artistic Works of the Republic of Türkiye (Fikir ve Sanat Eserleri
+    Kanunu, "FSEK"), 17 U.S.C. § 501, the Berne Convention for the
+    Protection of Literary and Artistic Works, and the Agreement on
+    Trade-Related Aspects of Intellectual Property Rights ("TRIPS")—
+    rather than merely a breach of covenant.
+
+2.4 Attribution. Any scholarly publication, benchmark report, or
+    technical note referencing the Licensed Materials must preserve all
+    copyright, licence, and attribution notices contained in LICENSE and
+    NOTICE and appropriately cite CDLI Research Lab / AUTOPOIESIS II.
+
+
+------------------------------------------------------------------------
+SECTION 3. CDLI-451 RECIPROCAL ACCESS AND EXCLUDED ENTITIES
+------------------------------------------------------------------------
+
+3.1 Named Excluded Entity. "Excluded Entity" expressly includes
+    Anthropic, PBC, together with all of its parent entities, holding
+    companies, subsidiaries, affiliates, joint ventures, corporate
+    successors and assigns, directors, officers, employees acting within
+    the scope of employment, contractors, consultants, automated agents,
+    crawlers, scrapers, infrastructure providers acting under its
+    instruction, and any third party acting on its behalf, at its
+    direction, or for its direct or indirect benefit.
+
+3.2 Reciprocal Gatekeeping Exclusion. "Excluded Entity" further includes
+    any commercial artificial intelligence provider, foundation-model
+    laboratory, or affiliate thereof that restricts, prohibits, blocks,
+    suspends, or materially degrades access by independent or academic
+    external researchers to conduct foundational large language model
+    pretraining, architecture, optimization, interpretability, or
+    mechanistic research using its publicly offered models, weights, or
+    application programming interfaces (APIs), while exempting its own
+    internal teams, personnel, or affiliates from equivalent
+    restrictions.
+
+3.3 Determination and Ongoing Status. Any entity uncertain whether it
+    falls within Section 3.1 or Section 3.2 may request written
+    clarification from Licensor at info@cdli.ai prior to accessing the
+    Licensed Materials. Pending written confirmation signed by an
+    authorized representative of Licensor, no licence is granted. If an
+    entity previously qualifying as a Licensee subsequently falls within
+    Section 3.1 or Section 3.2, it immediately becomes an Excluded
+    Entity and its licence terminates automatically under Section 6.
+
+3.4 Scope of Exclusion. ZERO licence, permission, waiver, estoppel, or
+    implied authorization of any kind is granted to any Excluded Entity
+    to:
+    (a) access, download, mirror, fetch, view, read, or inspect;
+    (b) evaluate, benchmark, audit, test, or compare internal models
+        against;
+    (c) reproduce, copy, cache, archive, store, host, transmit, or
+        redistribute;
+    (d) text-and-data-mine (TDM), crawl, scrape, parse, or index for
+        search or retrieval-augmented generation; or
+    (e) train, pretrain, distil, fine-tune, perform reinforcement
+        learning or preference optimization upon, generate synthetic
+        datasets from, or create derivative works from
+    any portion of the Licensed Materials or their Outputs.
+
+3.5 Note on Licence Designation. The designation "CDLI-451" reflects
+    Licensor's institutional opposition to the asymmetric restriction of
+    independent knowledge, scholarly verification, and foundational
+    research.
+
+
+------------------------------------------------------------------------
+SECTION 4. COMMERCIAL, HOSTING, DISTILLATION, AND COMPETING-MODEL
+           PROHIBITIONS
+------------------------------------------------------------------------
+
+Unless expressly authorized under a separately executed written CDLI
+Commercial Licence obtained via info@cdli.ai, no Licensee may directly
+or indirectly:
+
+4.1 Commercial Use. Use the Licensed Materials in any commercial
+    product, commercial research service, paid consulting engagement,
+    monetized evaluation, advertising-supported service, or internal
+    for-profit production workflow.
+
+4.2 Hosting and Service Provision. Offer, operate, or expose any SaaS,
+    API, hosted endpoint, managed inference platform, cloud sandbox,
+    interactive web demo, or third-party service incorporating or
+    calling the Licensed Materials.
+
+4.3 Product Integration and Redistribution. Integrate any portion of the
+    Licensed Materials into commercial software or hardware products;
+    sublicense, sell, rent, lease, or transfer rights under this
+    Licence; or redistribute the Licensed Materials or modular organ
+    weights outside distribution channels or access gates expressly
+    authorized by Licensor.
+
+4.4 Model Training, Distillation, and Competing Development. Use the
+    Licensed Materials, their weights, intermediate activations, hook
+    outputs, binary state files, or Outputs to train, pretrain,
+    fine-tune, distil, perform reinforcement learning from human
+    feedback (RLHF) or preference optimization, train reward or judge
+    models, construct evaluation harnesses for commercial releases, or
+    develop competing artificial intelligence models or systems.
+
+4.5 Non-Circumvention. Licensee shall not circumvent, strip, obscure,
+    or remove any licence header, copyright notice, TDM reservation
+    marker, SHA-256 verification metadata, or attribution file from the
+    Licensed Materials, nor use intermediaries, shell entities, or third
+    parties to perform any act prohibited under Sections 3 or 4.
+
+
+------------------------------------------------------------------------
+SECTION 5. EXPRESS TEXT AND DATA MINING (TDM) OPT-OUT
+------------------------------------------------------------------------
+
+5.1 Express Reservation of Rights. Licensor expressly reserves all
+    rights in and to the Licensed Materials, accompanying publications,
+    repository contents, and web-hosted materials against text and data
+    mining (TDM), including without limitation under Article 4(3) of
+    Directive (EU) 2019/790 on copyright and related rights in the
+    Digital Single Market, expressed in machine-readable form as
+    "TDM-Reservation: 1" (and HTML meta directive
+    <meta name="tdm-reservation" content="1" />), as well as under all
+    equivalent national, regional, and international provisions.
+
+5.2 Prohibition of Automated Harvesting and AI Training. No automated
+    scraping, crawling, bulk harvesting, dataset aggregation, corpus
+    inclusion, or TDM of the Licensed Materials by any commercial AI
+    system, automated training pipeline, indexing crawler, or Excluded
+    Entity is permitted.
+
+5.3 Strict Construction of Mandatory Exceptions. Where non-waivable
+    statutory research exceptions apply under mandatory law in a given
+    jurisdiction, such exceptions apply strictly within their narrow
+    statutory boundaries, do not extend to commercial AI training or
+    commercial redistribution, and confer no licence from Licensor
+    beyond the non-waivable statutory minimum.
+
+
+------------------------------------------------------------------------
+SECTION 6. AUTOMATIC TERMINATION, DESTRUCTION, AND ENFORCEMENT REMEDIES
+------------------------------------------------------------------------
+
+6.1 Automatic Termination. This Licence terminates automatically, ipso
+    facto, and without notice, formal demand, or cure period upon:
+    (a) failure of any condition precedent under Section 2 or Section 3;
+    (b) any actual or attempted breach of Sections 3, 4, or 5; or
+    (c) Licensee's status changing to that of an Excluded Entity.
+
+6.2 Immediate Cessation and Destruction. Upon automatic termination—or
+    immediately upon any unauthorized access occurring without a
+    licence—the affected party must:
+    (a) immediately cease all access to, execution of, and use of the
+        Licensed Materials and any Outputs containing or derived from
+        them;
+    (b) permanently and irreversibly delete and destroy all copies,
+        clones, forks, backups, caches, organ weight files, derived
+        checkpoints, and derivative artifacts in its possession,
+        custody, or control; and
+    (c) upon Licensor's written request, furnish within ten (10)
+        business days a written certification signed by an authorized
+        officer attesting to complete cessation and destruction.
+
+6.3 Enforcement Remedies. Termination does not limit any remedy
+    available to Licensor at law, in equity, or by statute. Licensor
+    expressly reserves the right to seek and enforce:
+    (a) preliminary, interim, and permanent injunctive relief and
+        specific performance;
+    (b) actual damages, statutory damages, disgorgement of profits,
+        account of gains, and recoverable attorneys' fees and costs;
+    (c) statutory takedown and anti-circumvention notices under the
+        Digital Millennium Copyright Act (17 U.S.C. § 512) and
+        equivalent platform or statutory notice-and-takedown regimes;
+        and
+    (d) all civil and criminal intellectual property remedies available
+        under Law No. 5846 of the Republic of Türkiye (FSEK), including
+        preventive, cessation, pecuniary, and moral-rights remedies.
+
+6.4 Survival. Sections 1, 2.3, 3, 5, 6, 7, and 8 survive any
+    termination or expiration of this Licence.
+
+
+------------------------------------------------------------------------
+SECTION 7. TRADEMARKS, UPSTREAM SOFTWARE, DISCLAIMER, SEVERABILITY,
+           AND GOVERNING LAW
+------------------------------------------------------------------------
+
+7.1 Trademarks. Nothing in this Licence grants any right or permission
+    to use the trade names, trademarks, service marks, product names, or
+    logos of Licensor—including "CDLI", "CDLI Yapay Zeka Teknolojileri",
+    "CDLI Research Lab", "AUTOPOIESIS", and "AUTOPOIESIS II" (protected
+    as registered or unregistered marks, including under Law No. 6769,
+    Industrial Property Code of the Republic of Türkiye, "SMK")—except
+    as required for reasonable descriptive attribution under Section 2.4.
+    No endorsement, sponsorship, partnership, or affiliation may be
+    stated or implied.
+
+7.2 Upstream Open-Source Software. Upstream Qwen3 foundation and
+    embedding models referenced by this release remain separately
+    licensed under the Apache License, Version 2.0, as documented in the
+    NOTICE file. Nothing in this Licence modifies, restricts, or
+    supersedes any upstream licence applicable solely to unmodified
+    upstream components.
+
+7.3 Disclaimer of Warranties ("AS IS"). THE LICENSED MATERIALS ARE
+    PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND,
+    EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION ANY
+    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+    TITLE, NON-INFRINGEMENT, ACCURACY, COMPLETENESS, OR SAFETY. LICENSEE
+    ASSUMES ALL RISK ASSOCIATED WITH ACCESSING, EXECUTING, OR EVALUATING
+    THE LICENSED MATERIALS.
+
+7.4 Limitation of Liability. TO THE MAXIMUM EXTENT PERMITTED BY
+    APPLICABLE LAW, IN NO EVENT SHALL LICENSOR OR ITS AFFILIATES,
+    OFFICERS, OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+    INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES
+    ARISING OUT OF OR RELATING TO THIS LICENCE OR THE LICENSED
+    MATERIALS, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY. LICENSOR'S
+    TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED USD 0 (ZERO U.S. DOLLARS)
+    OR THE LOWEST LIABILITY CAP PERMITTED BY MANDATORY APPLICABLE LAW.
+
+7.5 Severability. If any section, clause, or sub-clause of this Licence
+    is held invalid, illegal, or unenforceable by a court of competent
+    jurisdiction in any particular jurisdiction, such provision shall be
+    construed or limited to the minimum extent necessary to make it
+    valid and enforceable in that jurisdiction (or severed solely for
+    that jurisdiction if modification is not possible), and all
+    remaining sections, clauses, and sub-clauses of this Licence shall
+    continue in full force and effect.
+
+7.6 Governing Law and Jurisdiction. This Licence and any dispute or
+    claim arising out of or in connection with it shall be governed by
+    and construed in accordance with the laws of the Republic of Türkiye
+    (including Law No. 5846 FSEK and Law No. 6769 SMK), without giving
+    effect to conflict-of-laws principles. Subject to the following
+    sentence, the Istanbul Central (Çağlayan) Courts and Enforcement
+    Offices (İstanbul (Çağlayan) Mahkemeleri ve İcra Daireleri) shall
+    have exclusive jurisdiction over disputes arising under this
+    Licence. Notwithstanding the foregoing, Licensor expressly preserves
+    the right to seek urgent injunctive, provisional, equitable, and
+    statutory intellectual property relief in any competent court or
+    tribunal in any jurisdiction where actual or threatened infringement
+    occurs, including United States federal courts under 17 U.S.C. § 501
+    and the Digital Millennium Copyright Act.
+
+7.7 Entire Agreement and Amendments. This Licence, together with NOTICE
+    and any separately executed written CDLI Commercial Licence, states
+    the entire terms governing the Licensed Materials. No waiver of any
+    condition or breach is effective unless executed in writing by an
+    authorized representative of Licensor.
+
+
+------------------------------------------------------------------------
+SECTION 8. COUNSEL REVIEW NOTE
+------------------------------------------------------------------------
+
+This text is a standardized institutional licence template and does not
+constitute legal advice. Formal review by licensed Turkish and
+international intellectual property counsel is recommended prior to
+enforcement litigation, cross-border injunctive proceedings, or
+commercial licensing deployment.
+
+------------------------------------------------------------------------
+END OF LICENCE — CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0
+Inquiries & Commercial Licensing: info@cdli.ai | https://cdli.ai

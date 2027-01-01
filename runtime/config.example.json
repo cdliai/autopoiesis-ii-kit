@@ -1,0 +1,151 @@
+{
+  "name": "AUTOPOIESIS II",
+  "version": "2.1.1",
+  "release_date": "2026-12-27",
+  "licence": "CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0 (code and modular organ weights); upstream Qwen3 models Apache-2.0 (see NOTICE); private Turkish training corpora excluded (CDLI Proprietary Licence v1)",
+  "author": "Fatih Burak Karagoz",
+  "organization": "CDLI Research Lab",
+  "backbone": "v211_abliterated",
+  "alpha": 0.75,
+  "abliteration": "L12..30_lam1.15",
+  "weights_dir": "./weights",
+  "d_e": 1024,
+  "d_cortex": 2560,
+  "layers": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "film_cap": 0.35,
+  "tau_bounds": [0.75, 1.35],
+  "somatic_tau_sim": 0.28,
+  "ear_noise_floor": 0.08,
+  "hostility_gain": 1.35,
+  "curiosity_gain": 1.4,
+  "sleep_lora_rank": 8,
+  "state_format": {
+    "magic": "AUTOPO02",
+    "version": 2,
+    "default_filename": "entity_state_v211.bin",
+    "hash_algorithm": "sha256",
+    "zero_text_strings": true
+  },
+  "models": {
+    "cortex_abliterated_organ": "${AUTOPO_CORTEX_PATH:-Qwen/Qwen3-4B-Instruct-2507}",
+    "cortex_raw_abliterated": "${AUTOPO_ABLITERATED_PATH:-./models/qwen3-4b-instruct-abliterated-L12-30}",
+    "cortex_base_organ": "${AUTOPO_BASE_PATH:-Qwen/Qwen3-4B-Base}",
+    "encoder_frozen": "${AUTOPO_ENCODER_PATH:-Qwen/Qwen3-Embedding-0.6B}"
+  },
+  "architecture": {
+    "backbone": "v211_abliterated",
+    "alpha": 0.75,
+    "abliteration": "L12..30_lam1.15",
+    "d_e": 1024,
+    "d_z": 32,
+    "d_o": 8,
+    "d_cortex": 2560,
+    "num_hidden_layers": 36,
+    "layers": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    "start_layer": 14,
+    "end_layer": 30,
+    "num_modulated_layers": 17,
+    "h_dim": 16,
+    "u_dim": 256,
+    "z_l_dim": 32,
+    "film_cap": 0.35,
+    "tau_min": 0.75,
+    "tau_span": 0.6,
+    "tau_bounds": [0.75, 1.35],
+    "somatic_slots": 512,
+    "somatic_tau_sim": 0.28,
+    "trivalent_tau": 0.2,
+    "ear_noise_floor": 0.08,
+    "hostility_gain": 1.35,
+    "curiosity_gain": 1.4,
+    "use_rrep": true,
+    "sleep_rank": 4,
+    "sleep_alpha": 1.0,
+    "sleep_lora_rank": 8,
+    "sleep_lora_alpha": 16.0,
+    "sleep_lora_max_fro_per_layer": 0.25,
+    "r_rep_on_p_spam_gt": 0.3
+  },
+  "channel_tokens": [
+    "<|other|>",
+    "<|inner|>",
+    "<|speak|>",
+    "<|yield|>"
+  ],
+  "channel_token_ids": {
+    "<|other|>": 151669,
+    "<|inner|>": 151670,
+    "<|speak|>": 151671,
+    "<|yield|>": 151672
+  },
+  "daemon": {
+    "host": "127.0.0.1",
+    "port": 8092,
+    "band1_hz": 1.0,
+    "telemetry_ws_path": "/ws/telemetry",
+    "state_file": "entity_state_v211.bin"
+  },
+  "checkpoints": {
+    "v21_endocrine_core.safetensors": {
+      "file": "v21_endocrine_core.safetensors",
+      "bytes": 1239440,
+      "sha256": "0ab1e60c9b4e4dc92167da343abd252a58b84a8793c500b5aa6892d9b166df2f",
+      "num_tensors": 35,
+      "metadata": {
+        "steps": "620",
+        "organ": "v21_endocrine_core"
+      }
+    },
+    "v211_sensory_ear_tr.safetensors": {
+      "file": "v211_sensory_ear_tr.safetensors",
+      "bytes": 4229948,
+      "sha256": "90e0b2e737947869e5bffccd158f6fe5b1946456fcf2539eeaa848f3f8578e6c",
+      "num_tensors": 8,
+      "metadata": {
+        "labels": "slang_hostility,dry_irony,sincere_curiosity,repetitive_spam,neutral_prose",
+        "num_classes": "5",
+        "hidden_dim": "512",
+        "embed_dim": "1024",
+        "residual_scale": "0.35"
+      }
+    },
+    "v21_neuromod_bridge.safetensors": {
+      "file": "v21_neuromod_bridge.safetensors",
+      "bytes": 23655196,
+      "sha256": "9f3057384b3aedce25b6fa045c5f940268281c6274db80cd813199fd1214d8d1",
+      "num_tensors": 174,
+      "metadata": {
+        "steps": "620",
+        "organ": "v21_neuromod_bridge"
+      }
+    },
+    "v21_prefrontal_exec.safetensors": {
+      "file": "v21_prefrontal_exec.safetensors",
+      "bytes": 9733480,
+      "sha256": "e6e3213399a77b04ec7c87c732a1dcc256b260389f686b0e24c5d17c76c4e91d",
+      "num_tensors": 26,
+      "metadata": {
+        "organ": "v21_prefrontal_exec",
+        "steps": "620"
+      }
+    }
+  },
+  "decoding": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "no_repeat_ngram_size": 4,
+    "history_mode": "clean_other_speak_only_no_inner",
+    "history_max_exchanges": 4
+  },
+  "guarded_sleep": {
+    "lr": 8e-05,
+    "kl_beta": 0.25,
+    "weight_decay": 0.05,
+    "early_stop_kl": 0.45,
+    "early_stop_nll": 0.75,
+    "max_fro_per_layer": 0.25,
+    "anchor_replay_fraction": 0.5,
+    "anchor_replay_weight": 0.5
+  }
+}

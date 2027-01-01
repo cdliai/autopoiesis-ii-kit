@@ -1,0 +1,91 @@
+NOTICE
+======
+
+AUTOPOIESIS II — Modular Neuromodulatory Organs & Runtime Kit (v2.1.1)
+Copyright (c) 2026 CDLI Yapay Zeka Teknolojileri / CDLI Research Lab
+https://cdli.ai | info@cdli.ai
+
+This distribution contains original software, documentation, binary state
+codec definitions, verification harnesses, and modular organ weights
+authored by CDLI Yapay Zeka Teknolojileri / CDLI Research Lab, and
+interoperates with third-party upstream foundation models that are NOT
+redistributed inside this package.
+
+------------------------------------------------------------------------
+1. CDLI ORIGINAL WORKS (CDLI-451 LICENCE)
+------------------------------------------------------------------------
+
+The following components are original works of CDLI Yapay Zeka
+Teknolojileri / CDLI Research Lab and are governed EXCLUSIVELY by the
+CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0 (see LICENSE):
+
+  - Modular organ weights (~37.06 MiB / 38,858,064 bytes total):
+      * weights/v21_endocrine_core.safetensors       (1,239,440 B)
+        SHA-256: 0ab1e60c9b4e4dc92167da343abd252a58b84a8793c500b5aa6892d9b166df2f
+      * weights/v21_neuromod_bridge.safetensors     (23,655,196 B)
+        SHA-256: 9f3057384b3aedce25b6fa045c5f940268281c6274db80cd813199fd1214d8d1
+      * weights/v21_prefrontal_exec.safetensors      (9,733,480 B)
+        SHA-256: e6e3213399a77b04ec7c87c732a1dcc256b260389f686b0e24c5d17c76c4e91d
+      * weights/v211_sensory_ear_tr.safetensors      (4,229,948 B)
+        SHA-256: 90e0b2e737947869e5bffccd158f6fe5b1946456fcf2539eeaa848f3f8578e6c
+  - Neuromodulatory organ and hook library (src/)
+  - Surgical orthogonal multi-direction abliteration CLI
+    (scripts/abliterate_multidir.py)
+  - AUTOPO02 zero-text binary state engine, lineage hasher, and 3-band
+    daemon runtime (runtime/)
+  - Verification scripts, model cards, technical figures, and
+    documentation
+
+Private CDLI training, stance-grounding, evaluation, and
+sensory-calibration corpora, internal curation pipelines, and unreleased
+checkpoints are proprietary trade secrets of CDLI Yapay Zeka Teknolojileri
+and are NOT included in this distribution.
+
+------------------------------------------------------------------------
+2. UPSTREAM THIRD-PARTY MODEL ATTRIBUTIONS (APACHE LICENSE 2.0)
+------------------------------------------------------------------------
+
+This kit references and interoperates with the following frozen upstream
+models developed and published by Alibaba Cloud / Qwen Team under the
+Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0):
+
+  1. Qwen/Qwen3-4B-Instruct-2507
+     Copyright (c) Alibaba Cloud / Qwen Team.
+     Licence: Apache License, Version 2.0.
+     Role: Referenced frozen causal language model backbone used as the
+     target architecture for modular neuromodulatory hook attachment and
+     controlled evaluation in AUTOPOIESIS II.
+
+  2. Qwen/Qwen3-Embedding-0.6B
+     Copyright (c) Alibaba Cloud / Qwen Team.
+     Licence: Apache License, Version 2.0.
+     Role: Referenced frozen multilingual text encoder paired with
+     weights/v211_sensory_ear_tr.safetensors.
+
+  3. Qwen/Qwen3-4B-Base (referenced baseline in technical documentation)
+     Copyright (c) Alibaba Cloud / Qwen Team.
+     Licence: Apache License, Version 2.0.
+     Role: Referenced unmodified base cortex baseline evaluated in the
+     AUTOPOIESIS II three-way comparison.
+
+No unmodified upstream Qwen3 weight files are redistributed in this kit.
+Qualifying users obtaining upstream Qwen3 weights directly from their
+official publishers remain subject to the Apache License, Version 2.0
+for those unmodified upstream model weights.
+
+Nothing in this kit implies sponsorship, endorsement, affiliation, or
+partnership with Alibaba Cloud or the Qwen Team.
+
+------------------------------------------------------------------------
+3. NOTICE ON RIGHTS AND SEPARATION
+------------------------------------------------------------------------
+
+The upstream Apache License 2.0 applies solely to unmodified upstream
+Qwen3 components. It does NOT apply to, modify, or supersede the
+CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0 governing all
+CDLI original code, organ weights, binary state formats, scripts, and
+documentation listed in Section 1.
+
+Non-legal-advice notice: This NOTICE file is provided for institutional
+attribution and licensing clarity. Consult licensed intellectual property
+counsel regarding specific redistribution or deployment obligations.
