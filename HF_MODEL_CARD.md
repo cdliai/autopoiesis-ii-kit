@@ -28,7 +28,8 @@ base_model: Qwen/Qwen3-4B-Instruct-2507
 # AUTOPOIESIS II: Modular Neuromodulatory Organs
 
 **Organization:** CDLI Yapay Zeka Teknolojileri / CDLI Research Lab (`https://cdli.ai/research/autopoiesis-ii/`)  
-**Authors:** CDLI Research Team (PI / Corresponding: Fatih Burak Karagöz, `research@cdli.ai`)  
+**Authors:** Fatih Burak Karagöz (corresponding, `research@cdli.ai`), CDLI Research Team  
+**Paper:** DOI [10.5281/zenodo.25871191](https://doi.org/10.5281/zenodo.25871191)  
 **License:** `CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0` (see [`LICENSE`](LICENSE)) for all CDLI organ weights, architecture code, abliteration CLI, and runtime kit. Upstream `Qwen3` models remain under Apache-2.0 (see [`NOTICE`](NOTICE)). See [`SAFETY.md`](SAFETY.md) for the dual-use statement. Private Turkish training corpora and internal curation pipelines remain under `CDLI Proprietary Licence v1` and are excluded from this release.
 
 > **Research disclaimer:** This repository provides modular state-regulation weights and evaluation/runtime infrastructure studied on a single 4.02B-parameter `Qwen3` model family. It makes **no claim** of consciousness, sentience, feelings, awareness, inner life, or moral status.
