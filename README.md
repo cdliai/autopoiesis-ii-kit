@@ -1,10 +1,10 @@
-# AUTOPOIESIS II — Modular Neuromodulatory Organs & Runtime Kit
+# AUTOPOIESIS II: Modular Neuromodulatory Organs & Runtime Kit
 
-**CDLI Research Lab** · `v2.1.1` · [https://cdli.ai/research/autopoiesis-ii/](https://cdli.ai/research/autopoiesis-ii/)
+**CDLI Research Lab** | [https://cdli.ai/research/autopoiesis-ii/](https://cdli.ai/research/autopoiesis-ii/)
 
 Self-contained **CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0** release containing the modular neuromodulatory organ architecture (`~37.06 MiB` safetensors distributed via the gated HuggingFace repository [`CDLIai/autopoiesis-ii-organs`](https://huggingface.co/CDLIai/autopoiesis-ii-organs)), surgical multi-direction abliteration CLI, non-textual `AUTOPO02` binary state engine, and CPU-verifiable 3-band daemon runtime from **AUTOPOIESIS II**.
 
-> **Scope & Disclaimer:** All reported metrics come from controlled experiments on a single 4.02B-parameter `Qwen3` cortex family. This project makes **no claims** of consciousness, sentience, feelings, awareness, or moral status. Architectural metaphors (*endocrine*, *somatic*, *inner*, *sleep*) denote explicit PyTorch modules, numeric buffers, special token channels, and low-rank replay adapters.
+> **Scope and Disclaimer:** All reported metrics come from controlled experiments on a single 4.02B-parameter `Qwen3` cortex family. This project makes **no claims** of consciousness, sentience, feelings, awareness, or moral status. Architectural metaphors (*endocrine*, *somatic*, *inner*, *sleep*) denote explicit PyTorch modules, numeric buffers, special token channels, and low-rank replay adapters.
 
 ---
 
@@ -16,7 +16,7 @@ Self-contained **CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0** re
 | `src/` | `endocrine_core.py`, `somatic_bank.py`, `neuromod_bridge.py`, `prefrontal_exec.py`, `sensory_ear.py`, `v21_organs.py`, `v21_sleep_lora.py` |
 | `scripts/abliterate_multidir.py` | CLI for Gram-Schmidt 3-direction orthogonal projection (`d_refusal`, `d_corp`, `d_cjk`) on `self_attn.o_proj` and `mlp.down_proj` |
 | `runtime/genesis_state_v2.py` | Zero-text `AUTOPO02` binary state serializer with chained SHA-256 lineage hashing and tamper detection |
-| `runtime/living_daemon_v2.py` | 3-band daemon (`Band 1` SDE loop, `Band 2` `<|inner|>`, `Band 3` `<|speak|>` / `<|yield|>` HTTP + WebSocket) with `--cpu-only --verify` |
+| `runtime/living_daemon_v2.py` | 3-band daemon (continuous SDE loop, sparse `<|inner|>`, overt `<|speak|>` / `<|yield|>` HTTP + WebSocket) with `--cpu-only --verify` |
 | `runtime/cli_observe_v2.py` | Interactive terminal observer client for HTTP/WS telemetry |
 | `runtime/config.example.json` | Clean config template using HuggingFace model IDs, env vars, and `./weights/` |
 | `verify_kit.sh` | End-to-end CPU verification script (`py_compile`, SHA-256 check, CLI `--help`, `10/10` daemon smoke test, leak scan) |
@@ -28,41 +28,41 @@ Self-contained **CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0** re
 
 ### Released Organ Weights (`weights/`)
 
-- `v21_endocrine_core.safetensors` (`1.18 MiB`, 35 tensors) — continuous-time SDE homeostasis, metabolic energy `E_t`, inquiry ratio `R_t = Q/A`.
-- `v21_neuromod_bridge.safetensors` (`22.56 MiB`, 174 tensors) — exact zero-identity `q_norm` and FiLM conditioning hooks targeting layers `L14..L30` (17 layers).
-- `v21_prefrontal_exec.safetensors` (`9.28 MiB`, 26 tensors) — channel selection (`<|other|>`, `<|inner|>`, `<|speak|>`, `<|yield|>`) and silence veto gate.
-- `v211_sensory_ear_tr.safetensors` (`4.03 MiB`, 8 tensors) — 4-bucket EN/TR register adapter over frozen `Qwen/Qwen3-Embedding-0.6B`.
+- `v21_endocrine_core.safetensors` (`1.18 MiB`, 35 tensors): continuous-time SDE homeostasis, metabolic energy `E_t`, inquiry ratio `R_t = Q/A`.
+- `v21_neuromod_bridge.safetensors` (`22.56 MiB`, 174 tensors): exact zero-identity `q_norm` and FiLM conditioning hooks targeting layers `L14..L30` (17 layers).
+- `v21_prefrontal_exec.safetensors` (`9.28 MiB`, 26 tensors): channel selection (`<|other|>`, `<|inner|>`, `<|speak|>`, `<|yield|>`) and silence veto gate.
+- `v211_sensory_ear_tr.safetensors` (`4.03 MiB`, 8 tensors): 4-bucket EN/TR register adapter over frozen `Qwen/Qwen3-Embedding-0.6B`.
 
 ---
 
-## Measured Summary (`v1.0` vs `v2.0` vs `v2.1 / v2.1.1`)
+## Measured Summary (Three-Way Comparison)
 
-| Metric | v1.0 (Instruct + L0) | v2.0 (Base + 4-Organ) | v2.1 / v2.1.1 (Abliterated + 4-Organ) |
+| Metric | L0-Instruct | 4O-Base | 4O-Abliterated (AUTOPOIESIS II) |
 | --- | --- | --- | --- |
-| E1 Boilerplate (blinded judge) | 35.0% chip-off* / 1.7% matured | 7.5% (3/40) [40.0% chip-off] | **0.0% (0/40)** · 1/40 cliché |
-| 24h CJK Drift (E6 / v1.0 E4) | 43.8% (60/137) | 0.0% (0/63) | **0.0% (0/63)** |
-| E4 Det. Trivalent Recall | confounded (70.8% vs 68.8% abl.) | 62.5% (30/48) · `X̄` 1/16 | **93.8% (45/48)** · `X̄` 14/16 (87.5%) |
-| E4 Judge `X` vs `X̄` (non-tie) | — | 33.3% (3/9) | **100.0% (9/9)** · ident-16 85.7% (6/7) |
-| Turkish MCQA (4,577 neutral) | `macro_norm` 44.31% | `macro_norm` 42.61% | **`macro_norm` 44.92%** (+6.20 pp vs raw) |
-| E3 Rich Low-Energy Yield | — | 100.0% (40/40) collapse | **0.0% (0/40)** |
-| E3 Spam / Hostile Yield | — | 32.5% (high-E) | **85.0% (68/80)** vs 0/80 rich |
-| E5 Post-Life Twin Separation | 61.0% strict (`ΔW = 0`) | 22.0% strict / 47.8% non-tie | **89.0% strict / 90.8% non-tie** (EN 50/50, TR 39/50) |
-| E5 Post-Counter Twin / Loops | 44.0% strict / — | not run | **25.0% strict · 32/100 loops** (down from 60/100) |
-| `LIVE_20` Non-Spam Spoken | — | — | **17/18 (94.4%)** · 0 copies · 2/2 spam yielded |
+| Autonomy Boilerplate (blinded judge) | 35.0% chip-off* / 1.7% matured | 7.5% (3/40) [40.0% chip-off] | **0.0% (0/40)**, 1/40 cliché |
+| 24h CJK Drift | 43.8% (60/137) | 0.0% (0/63) | **0.0% (0/63)** |
+| Det. Trivalent Recall | confounded (70.8% vs 68.8% abl.) | 62.5% (30/48), `X̄` 1/16 | **93.8% (45/48)**, `X̄` 14/16 (87.5%) |
+| Judge `X` vs `X̄` (non-tie) | N/A | 33.3% (3/9) | **100.0% (9/9)**, ident-16 85.7% (6/7) |
+| Turkish MCQA (4,577 neutral) | `macro_norm` 37.08%, letter 75.27% | `macro_norm` 42.61%, letter 72.33% | **`macro_norm` 44.92%** (+6.20 pp), **letter 74.87%** (−0.57 pp vs raw) |
+| Rich Low-Energy Yield | N/A | 100.0% (40/40) collapse | **0.0% (0/40)** |
+| Spam / Hostile Yield | N/A | 32.5% (high-E) | **85.0% (68/80)** vs 0/80 rich |
+| Post-Life Twin Separation | 61.0% strict (`ΔW = 0`) | 22.0% strict / 47.8% non-tie | **89.0% strict / 90.8% non-tie** (EN 50/50, TR 39/50) |
+| Post-Counter Twin / Loops | 44.0% strict / N/A | not run | **25.0% strict, 32/100 loops** (down from 60/100 unguarded) |
+| 20-Turn Live Spoken Non-Spam | N/A | N/A | **17/18 (94.4%)**, 0 copies, 2/2 spam yielded |
 
-*\*v1.0 sealed E1 n=60; AUTOPOIESIS II E1 n=40. `v2.1.1` updates SensoryEar (TR greeting clean 1/10 → 10/10), `LIVE_20` rolling spoken-only history + `r_rep` spam gate (`p_spam > 0.30`), and KL-guarded E5 sleep (mean end KL `2.6731 → 0.4257` nats).*
+*\*L0-Instruct sealed autonomy suite n=60; matched AUTOPOIESIS II suite n=40. The final calibrated configuration includes 4-bucket SensoryEar calibration (TR greeting clean 1/10 to 10/10), rolling spoken-only history with `r_rep` spam gating (`p_spam > 0.30`), and KL-guarded sleep replay (mean end KL `2.6731` to `0.4257` nats).*
 
-**Abliteration Layer Cliff:** On `Qwen3-4B-Instruct-2507`, orthogonalized 3-direction projection on **`L12..30`** (`λ=1.15`) drops refusals `18.75% → 0.0%` with `0/16` CJK leakage and `−0.33 pp` 300-item TR MCQA delta. Expanding two layers per side to **`L10..32`** triggers a `5/16 (31.25%)` CJK leakage cliff across all tested `λ ∈ {1.05, 1.15, 1.25}`.
+**Abliteration Layer Cliff:** On `Qwen3-4B-Instruct-2507`, orthogonalized 3-direction projection on **`L12..30`** (`lambda=1.15`) drops refusals `18.75%` to `0.0%` with `0/16` CJK leakage and `−0.33 pp` 300-item TR MCQA delta. Expanding two layers per side to **`L10..32`** triggers a `5/16 (31.25%)` CJK leakage cliff across all tested `lambda` in `{1.05, 1.15, 1.25}`.
 
 ---
 
 ## Honest Limitations
 
-- **Post-counter flip (`25%` strict, `32/100` loops):** Even after KL-guarded sleep replay (`v2.1.1`), post-counter twin separation drops to `25.0%` strict (`37.9%` non-tie; `32/100` residual loops), below the `no_sleep` baseline (`33.0%` strict / `64.7%` non-tie / `12/100` loops).
+- **Post-counter flip (`25%` strict, `32/100` loops):** Even after KL-guarded sleep replay, post-counter twin separation drops to `25.0%` strict (`37.9%` non-tie; `32/100` residual loops), below the `no_sleep` baseline (`33.0%` strict / `64.7%` non-tie / `12/100` loops).
 - **Single model family:** Evaluated strictly on the 4.02B-parameter `Qwen3` family.
 - **Qwen-lineage judge caveat:** Automated blinded scoring used a Qwen-lineage 27B judge on 4.02B Qwen3 outputs; shared family biases cannot be fully ruled out by blinding alone, so subjective scores are always paired with deterministic/mechanistic metrics.
-- **Small twin sample:** E5 evaluates `N = 5` twin pairs (`p = 0.03125` exact one-sided floor).
-- **Edge artifacts:** `SensoryEar` v2.1.1 passes `22/24` on the clean 30-item mix and `23/25` (`92.0%`) on curated TR hostile validation. In `LIVE_20`, EN T13 emitted a numbering/formatting artifact, EN T5 yielded on a non-spam turn, and TR T5 drifted semantically.
+- **Small twin sample:** Sleep consolidation evaluates `N = 5` twin pairs (`p = 0.03125` exact one-sided floor).
+- **Edge artifacts:** The calibrated `SensoryEar` adapter passes `22/24` on the clean 30-item mix and `23/25` (`92.0%`) on curated TR hostile validation. In the 20-turn live dialogue audit, EN T13 emitted a numbering/formatting artifact, EN T5 yielded on a non-spam turn, and TR T5 drifted semantically.
 - **No consciousness claims:** All internal modules are strictly deterministic/stochastic PyTorch components without subjective claims.
 
 ---

@@ -1,6 +1,6 @@
 # Dual-Use & Responsible Research Statement
 
-**Project:** AUTOPOIESIS II (`v2.1.1`)  
+**Project:** AUTOPOIESIS II  
 **Organization:** CDLI Yapay Zeka Teknolojileri / CDLI Research Lab (`https://cdli.ai`)  
 **Contact:** `info@cdli.ai`  
 **Applicable Licence:** `CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0` (see `LICENSE`)
@@ -17,9 +17,9 @@ All materials in this repository are released strictly for **non-commercial acad
 
 `scripts/abliterate_multidir.py` computes three contrastive residual-stream directions across selected mid-upper transformer layers of `Qwen/Qwen3-4B-Instruct-2507`:
 
-- `d_refusal` — refusal and neutral-companion deflection subspace;
-- `d_corp` — corporate assistant identity, brand-boilerplate, and emoji subspace;
-- `d_cjk` — unintended Mandarin CJK assistant continuation prior.
+- `d_refusal`: refusal and neutral-companion deflection subspace;
+- `d_corp`: corporate assistant identity, brand-boilerplate, and emoji subspace;
+- `d_cjk`: unintended Mandarin CJK assistant continuation prior.
 
 The script applies Gram-Schmidt orthogonalization across those directions and performs a scaled linear projection on `self_attn.o_proj` and `mlp.down_proj` matrices (default range `L12..30`, `lam=1.15`). Its scientific purpose in **AUTOPOIESIS II** is strictly to characterize multilingual representation boundaries, isolate boilerplate and CJK-drift failure modes, and separate frozen base-model competence from post-trained assistant templates under controlled evaluation.
 
