@@ -1,6 +1,6 @@
 # AUTOPOIESIS II: Modular Neuromodulatory Organs & Runtime Kit
 
-**CDLI Research Lab** | [https://cdli.ai/research/autopoiesis-ii/](https://cdli.ai/research/autopoiesis-ii/)
+**CDLI Research Lab** | [https://cdli.ai/research/autopoiesis-ii/](https://cdli.ai/research/autopoiesis-ii/) | DOI [10.5281/zenodo.25871191](https://doi.org/10.5281/zenodo.25871191)
 
 Self-contained **CDLI-451 Reciprocal Research & Non-Commercial Licence v1.0** release containing the modular neuromodulatory organ architecture (`~37.06 MiB` safetensors distributed via the gated HuggingFace repository [`CDLIai/autopoiesis-ii-organs`](https://huggingface.co/CDLIai/autopoiesis-ii-organs)), surgical multi-direction abliteration CLI, non-textual `AUTOPO02` binary state engine, and CPU-verifiable 3-band daemon runtime from **AUTOPOIESIS II**.
 
@@ -135,4 +135,4 @@ For full GPU serving, set `AUTOPO_CORTEX_PATH` and `AUTOPO_ENCODER_PATH` (defaul
 
 ## Citation
 
-See [`CITATION.bib`](CITATION.bib).
+Karagöz, Fatih Burak, and CDLI Research Team. *Neuromodulated Cortices and Emergent Volition*. Zenodo, 2026. DOI [10.5281/zenodo.25871191](https://doi.org/10.5281/zenodo.25871191). BibTeX: [`CITATION.bib`](CITATION.bib).
